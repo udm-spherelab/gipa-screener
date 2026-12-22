@@ -1,0 +1,31 @@
+variable,n,r1_r2,r1_ai,r2_ai
+Author(s) and year of publication (A2-A3),5,5,5,5
+Journal / source (A4),5,5,5,5
+Country and city / locality (A6-A7),5,5,5,5
+Urban context type (A8),5,5,4,4
+Study design (B1),5,5,5,5
+Funding (B4),5,5,5,5
+Sponsor,5,2,0,4
+Type of greening intervention (C1),5,5,4,4
+Intervention narrative description (C3),5,5,5,5
+Stated goals / co-benefits (C5),5,5,5,5
+Spatial scale of intervention (D1),5,5,5,5
+Phase(s) of participation (D4),5,5,5,5
+Participatory method type - Geekiyanage taxonomy (E1),5,5,5,5
+Other methods reported (E2),5,5,2,2
+IAP2 level of participation (E3),5,5,4,4
+Type of participants (E5),5,5,5,5
+Recruitment modalities (E_rec),5,5,5,5
+Governance of participation (E_gov),5,5,4,4
+Temporal engagement (E_eng),5,4,4,5
+Participation rate (E_rate),5,4,5,5
+Impact of participation,5,5,5,5
+Impact of the intervention,5,5,4,4
+Success factors identified (H_succ),5,5,5,5
+Barriers identified (H_barr),5,5,4,4
+Types of justice - Schlosberg framework,5,5,5,5
+Beneficiary groups (F1d),5,5,4,4
+Representativeness and diversity of process (F2a),5,5,4,4
+Conflict and contestation (F2d),5,5,4,4
+Identity and representation (F3c),5,5,4,5
+Reported unintended adverse effects (F_adv),5,5,5,5

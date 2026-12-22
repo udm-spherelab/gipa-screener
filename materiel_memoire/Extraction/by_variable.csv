@@ -1,0 +1,61 @@
+sample,variable,n,r1_r2_count,r1_r2_agreement,r1_r2_pabak,r1_ai_count,r1_ai_agreement,r1_ai_pabak,r2_ai_count,r2_ai_agreement,r2_ai_pabak,mean_pabak,human_ai_mean_pabak
+validation,Author(s) and year of publication (A2-A3),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Journal / source (A4),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Country and city / locality (A6-A7),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Urban context type (A8),5,5,1.0,1.0,4,0.8,0.6,4,0.8,0.6,0.733333,0.6
+validation,Study design (B1),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Funding (B4),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Sponsor,5,2,0.4,-0.2,0,0.0,-1.0,4,0.8,0.6,-0.2,-0.2
+validation,Type of greening intervention (C1),5,5,1.0,1.0,4,0.8,0.6,4,0.8,0.6,0.733333,0.6
+validation,Intervention narrative description (C3),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Stated goals / co-benefits (C5),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Spatial scale of intervention (D1),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Phase(s) of participation (D4),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Participatory method type - Geekiyanage taxonomy (E1),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Other methods reported (E2),5,5,1.0,1.0,2,0.4,-0.2,2,0.4,-0.2,0.2,-0.2
+validation,IAP2 level of participation (E3),5,5,1.0,1.0,4,0.8,0.6,4,0.8,0.6,0.733333,0.6
+validation,Type of participants (E5),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Recruitment modalities (E_rec),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Governance of participation (E_gov),5,5,1.0,1.0,4,0.8,0.6,4,0.8,0.6,0.733333,0.6
+validation,Temporal engagement (E_eng),5,4,0.8,0.6,4,0.8,0.6,5,1.0,1.0,0.733333,0.8
+validation,Participation rate (E_rate),5,4,0.8,0.6,5,1.0,1.0,5,1.0,1.0,0.866667,1.0
+validation,Impact of participation,5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Impact of the intervention,5,5,1.0,1.0,4,0.8,0.6,4,0.8,0.6,0.733333,0.6
+validation,Success factors identified (H_succ),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Barriers identified (H_barr),5,5,1.0,1.0,4,0.8,0.6,4,0.8,0.6,0.733333,0.6
+validation,Types of justice - Schlosberg framework,5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+validation,Beneficiary groups (F1d),5,5,1.0,1.0,4,0.8,0.6,4,0.8,0.6,0.733333,0.6
+validation,Representativeness and diversity of process (F2a),5,5,1.0,1.0,4,0.8,0.6,4,0.8,0.6,0.733333,0.6
+validation,Conflict and contestation (F2d),5,5,1.0,1.0,4,0.8,0.6,4,0.8,0.6,0.733333,0.6
+validation,Identity and representation (F3c),5,5,1.0,1.0,4,0.8,0.6,5,1.0,1.0,0.866667,0.8
+validation,Reported unintended adverse effects (F_adv),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Author(s) and year of publication (A2-A3),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Journal / source (A4),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Country and city / locality (A6-A7),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Urban context type (A8),5,5,1.0,1.0,4,0.8,0.6,4,0.8,0.6,0.733333,0.6
+post_validation,Study design (B1),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Funding (B4),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Sponsor,5,4,0.8,0.6,3,0.6,0.2,4,0.8,0.6,0.466667,0.4
+post_validation,Type of greening intervention (C1),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Intervention narrative description (C3),5,4,0.8,0.6,4,0.8,0.6,5,1.0,1.0,0.733333,0.8
+post_validation,Stated goals / co-benefits (C5),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Spatial scale of intervention (D1),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Phase(s) of participation (D4),5,4,0.8,0.6,4,0.8,0.6,5,1.0,1.0,0.733333,0.8
+post_validation,Participatory method type - Geekiyanage taxonomy (E1),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Other methods reported (E2),5,4,0.8,0.6,3,0.6,0.2,2,0.4,-0.2,0.2,0.0
+post_validation,IAP2 level of participation (E3),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Type of participants (E5),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Recruitment modalities (E_rec),5,4,0.8,0.6,4,0.8,0.6,5,1.0,1.0,0.733333,0.8
+post_validation,Governance of participation (E_gov),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Temporal engagement (E_eng),5,4,0.8,0.6,3,0.6,0.2,5,1.0,1.0,0.6,0.6
+post_validation,Participation rate (E_rate),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Impact of participation,5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Impact of the intervention,5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Success factors identified (H_succ),5,4,0.8,0.6,4,0.8,0.6,5,1.0,1.0,0.733333,0.8
+post_validation,Barriers identified (H_barr),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Types of justice - Schlosberg framework,5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Beneficiary groups (F1d),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Representativeness and diversity of process (F2a),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Conflict and contestation (F2d),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0
+post_validation,Identity and representation (F3c),5,5,1.0,1.0,4,0.8,0.6,4,0.8,0.6,0.733333,0.6
+post_validation,Reported unintended adverse effects (F_adv),5,5,1.0,1.0,5,1.0,1.0,5,1.0,1.0,1.0,1.0

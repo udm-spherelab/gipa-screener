@@ -27,6 +27,24 @@ Follow the [API setup guidance](../README.md). The model script uses `openai` an
 | [Version 1 prompt](Precoding%20prompt_precoding_v1.py) | `prompt_precoding_v1.py` |
 | [16 annotated examples](Precoding%20few_shot_examples_precoding.json) | `few_shot_examples_precoding.json` |
 
+The 16 [annotated examples](Precoding%20few_shot_examples_precoding.json) retain the original `article_ref`, five sets of code assignments and `emergent_themes`. We added a `doi` field to each entry using the extraction register. The DOI identifies the source and is excluded from model messages.
+
+Fill only `passages` in a local copy. Use the reviewed extraction text for the matching article. The `build_input` function in the prompt module assembles the five labelled sections into one string. The following layout shows where to insert each passage.
+
+```text
+H_succ: [success factors]
+
+H_barr: [barriers]
+
+impact_participation: [impacts of participation]
+
+conflict: [conflict and contestation]
+
+adverse_effects: [adverse effects]
+```
+
+Replace each bracketed label with the corresponding text. Use `not reported` where the reviewed extraction contains no information. Preserve the existing code assignments, including `NR`.
+
 Copy the reviewed extraction output to `resultats_extraction.csv`. Keep all three header rows in order (title, sections, field names). Preserve the article identifier `_article_id`, the author and year field and the following headings.
 
 | Input field | Dimension | Codes |

@@ -21,6 +21,8 @@ Follow the [API setup guidance](../README.md). The extraction script uses `opena
 | [Grid](Extraction%20extraction_grid.csv) | `extraction_grid.csv` |
 | [Two annotated examples](Extraction%20few_shot_examples.json) | `few_shot_examples.json` |
 
+In both [annotated examples](Extraction%20few_shot_examples.json), only `passages` was cleared. The DOI remains in `A1` and the 30 extraction variables retain their original values. Use the DOI to locate each article and insert the supporting source passages as a single string in your local copy. Keep the existing keys and value types, including the arrays in `C5`, `D4` and `H1`. Do not add a separate `doi` field.
+
 Place PDF or TXT files in `full_texts_pdf/` and run `python run_extraction.py` from the working directory. The script uses a 20,000-word threshold for switching to passage retrieval. It writes `extraction/resultats_extraction.csv`. Review the extracted passages and retain the original column headings for pre-coding.
 
 ## Duration and frequency of participation

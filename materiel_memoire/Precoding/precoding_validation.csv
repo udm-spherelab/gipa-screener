@@ -1,7 +1,0 @@
-sample,articles,dimension,label,codes,reported_agreement_pct,reported_kappa,reported_pabak
-validation,10,SUC,Success factors,9,93.3,0.84,0.87
-validation,10,BAR,Barriers,10,95.0,0.87,0.90
-validation,10,IMP,Impacts of participation,6,90.0,0.71,0.80
-validation,10,CON,Conflict and contestation,5,100.0,1.00,1.00
-validation,10,ADV,Adverse effects,4,100.0,1.00,1.00
-validation,10,All,All dimensions combined,34,95.0,0.86,0.90

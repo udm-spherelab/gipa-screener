@@ -1,0 +1,178 @@
+[
+  {
+    "doi": "10.1016/j.cities.2025.106239",
+    "article_ref": "Thorsson 2025",
+    "passages": "",
+    "H_succ": "NR",
+    "H_barr": "NR",
+    "impact_participation": "NR",
+    "conflict": "NR",
+    "adverse_effects": "NR",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.1016/j.ufug.2016.06.009",
+    "article_ref": "Yamaki 2016",
+    "passages": "",
+    "H_succ": "SUC2",
+    "H_barr": "BAR1, BAR4, BAR8",
+    "impact_participation": "IMP1, IMP5",
+    "conflict": "CON1, CON4",
+    "adverse_effects": "NR",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.1016/j.cacint.2025.100286",
+    "article_ref": "Abrantes 2026",
+    "passages": "",
+    "H_succ": "SUC1a, SUC1b, SUC1c, SUC2",
+    "H_barr": "BAR1, BAR3, BAR2a, BAR2b",
+    "impact_participation": "IMP2, IMP1",
+    "conflict": "CON1",
+    "adverse_effects": "ADV3",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.1016/j.nbsj.2025.100224",
+    "article_ref": "Bauer 2025",
+    "passages": "",
+    "H_succ": "SUC7, SUC4, SUC1a, SUC1b",
+    "H_barr": "BAR2a, BAR1, BAR7",
+    "impact_participation": "IMP5",
+    "conflict": "CON3",
+    "adverse_effects": "ADV1",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.1016/j.jaging.2024.101216",
+    "article_ref": "Swift 224",
+    "passages": "",
+    "H_succ": "SUC3, SUC6",
+    "H_barr": "BAR2b",
+    "impact_participation": "IMP2",
+    "conflict": "CON0",
+    "adverse_effects": "ADV3",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.14324/RFA.05.1.09",
+    "article_ref": "Antaki 2021",
+    "passages": "",
+    "H_succ": "SUC3, SUC4",
+    "H_barr": "BAR5",
+    "impact_participation": "IMP6",
+    "conflict": "CON0",
+    "adverse_effects": "NR",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.21837/pm.v20i24.1215",
+    "article_ref": "Nordin 2022",
+    "passages": "",
+    "H_succ": "SUC7, SUC3",
+    "H_barr": "BAR4, BAR2b",
+    "impact_participation": "IMP3",
+    "conflict": "CON0",
+    "adverse_effects": "NR",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.3389/fpubh.2023.1147967",
+    "article_ref": "Schanbacher 2023",
+    "passages": "",
+    "H_succ": "SUC5, SUC1a",
+    "H_barr": "BAR7, BAR2a, BAR2b",
+    "impact_participation": "IMP1",
+    "conflict": "CON0",
+    "adverse_effects": "NR",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.3389/frsc.2022.962168",
+    "article_ref": "Hardoy 2022",
+    "passages": "",
+    "H_succ": "SUC1a, SUC1b, SUC7, SUC4",
+    "H_barr": "BAR7, BAR1, BAR2b",
+    "impact_participation": "IMP4, IMP1",
+    "conflict": "NR",
+    "adverse_effects": "NR",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.3389/frsc.2024.1445754",
+    "article_ref": "Zong 2024",
+    "passages": "",
+    "H_succ": "SUC7, SUC4",
+    "H_barr": "BAR2a, BAR2b, BAR4, BAR5",
+    "impact_participation": "IMP1",
+    "conflict": "CON0",
+    "adverse_effects": "ADV2",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.3390/ijerph17082818",
+    "article_ref": "García de Jalón 2020",
+    "passages": "",
+    "H_succ": "SUC3",
+    "H_barr": "BAR0",
+    "impact_participation": "IMP3",
+    "conflict": "CON0",
+    "adverse_effects": "ADV2",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.3390/land12020415",
+    "article_ref": "Brom 2023",
+    "passages": "",
+    "H_succ": "SUC3",
+    "H_barr": "BAR1",
+    "impact_participation": "IMP3, IMP4",
+    "conflict": "CON4",
+    "adverse_effects": "NR",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.3390/su11030647",
+    "article_ref": "Martinez-Juarez 2019",
+    "passages": "",
+    "H_succ": "SUC2",
+    "H_barr": "BAR0",
+    "impact_participation": "IMP3, IMP5",
+    "conflict": "CON0",
+    "adverse_effects": "NR",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.3390/su13168937",
+    "article_ref": "Wijesinghe 2021",
+    "passages": "",
+    "H_succ": "SUC1a, SUC5, SUC7",
+    "H_barr": "BAR1, BAR3, BAR2a",
+    "impact_participation": "IMP2, IMP1",
+    "conflict": "CON1",
+    "adverse_effects": "ADV2, ADV1",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.3828/tpr.2018.40",
+    "article_ref": "Könst 2018",
+    "passages": "",
+    "H_succ": "SUC3, SUC7",
+    "H_barr": "BAR2b, BAR3, BAR1",
+    "impact_participation": "IMP1, IMP5",
+    "conflict": "CON1",
+    "adverse_effects": "ADV4",
+    "emergent_themes": []
+  },
+  {
+    "doi": "10.46467/TdD39.2023.208-227",
+    "article_ref": "Critchley 2023",
+    "passages": "",
+    "H_succ": "SUC3",
+    "H_barr": "BAR3, BAR6",
+    "impact_participation": "IMP6, IMP5",
+    "conflict": "CON1, CON2",
+    "adverse_effects": "ADV4",
+    "emergent_themes": []
+  }
+]

@@ -1,0 +1,35 @@
+dimension,dimension_label,code,theme,description_or_markers,description_source
+SUC,Success factors,SUC1a,Institutional / policy support,"Formal partnerships, political leadership, policy integration, municipal/government support (excluding funding)",Codebook
+SUC,Success factors,SUC1b,Financial resources,"Grants, stable funding, sponsorship, donations",Codebook
+SUC,Success factors,SUC1c,Land tenure security,"Secure tenure, formal land agreement, site access",Codebook
+SUC,Success factors,SUC2,Social capital & trust,"Networks, cooperation, cohesion, trust among actors",Codebook
+SUC,Success factors,SUC3,Participatory process design,"Co-design, flexibility, low entry barriers, adapted structure",Codebook
+SUC,Success factors,SUC4,Leadership / stewardship & continuity,"Individual or collective stewardship, facilitation, succession",Codebook
+SUC,Success factors,SUC5,Communication / education / awareness,"Educational programs, clear communication, awareness-raising",Codebook
+SUC,Success factors,SUC6,Recognition of participant agency,"Choice, autonomy, strengths-based approach",Codebook
+SUC,Success factors,SUC7,Local anchoring / contextual fit,"Proximity, visibility, fit with needs and site",Codebook
+BAR,Barriers,BAR0,No specific barrier reported,Text explicitly indicates absence of a barrier related to participation,Codebook
+BAR,Barriers,BAR1,Institutional constraints / top-down governance,"Bureaucracy, unclear mandates, tokenistic consultation, top-down",Codebook
+BAR,Barriers,BAR2a,Financial constraints,"Unstable/insufficient funding, financial dependency",Codebook
+BAR,Barriers,BAR2b,Labour / time constraints,"Unstable volunteering, recruitment, availability, tight deadlines",Codebook
+BAR,Barriers,BAR3,Land / legal insecurity,"Uncertain tenure, absence of formal ownership, threat of reclamation (mirrors SUC1c)",Codebook
+BAR,Barriers,BAR4,Representativeness / inclusion deficits,"Self-selection, exclusion of groups, language, physical access",Codebook
+BAR,Barriers,BAR5,Knowledge / skills deficits,"Lack of expertise, low public understanding",Codebook
+BAR,Barriers,BAR6,Distrust / power asymmetries,"Skepticism toward participatory ""rhetoric"", unequal power",Codebook
+BAR,Barriers,BAR7,External shocks / context,"COVID-19, seasonality, weather conditions",Codebook
+BAR,Barriers,BAR8,Fragility of continuity / sustainability,"Burnout, dependence on leaders, aging membership",Codebook
+IMP,Impacts of participation,IMP1,"Social capital, cohesion, collective learning","Trust, social ties, mutual learning",Codebook
+IMP,Impacts of participation,IMP2,Empowerment / ownership,"Autonomy, sense of belonging, resistance to stereotypes",Codebook
+IMP,Impacts of participation,IMP3,Influence on decision / design,"Shaped the outcome, priorities, final plan",Codebook
+IMP,Impacts of participation,IMP4,Institutional / behavioural change,"Change among elected officials, professionals, designers",Codebook
+IMP,Impacts of participation,IMP5,"Limited, unmeasured, or undemonstrated impact","Effect not evaluated, restricted scope, purely consultative role",Codebook
+IMP,Impacts of participation,IMP6,Skill-building / education,"Skills, transferable learning",Codebook
+CON,Conflict and contestation,CON0,Explicitly no conflict reported,The study explicitly states that no conflict occurred.,Theme paraphrase
+CON,Conflict and contestation,CON1,Community vs authority / institution,"Decision-making power, land use, municipal management",Codebook
+CON,Conflict and contestation,CON2,Intra-community conflict,"Internal norms, internal exclusion, gatekeeping",Codebook
+CON,Conflict and contestation,CON3,Tension between uses / livelihoods vs conservation-formalization,Competing uses of a site or tension between livelihoods and conservation or formalisation.,Theme paraphrase
+CON,Conflict and contestation,CON4,Disagreements among stakeholders on priorities,"Resource allocation, diverging prioritization",Codebook
+ADV,Adverse effects,ADV1,Displacement / exclusion / gentrification,"Displacement, exclusion or gentrification associated with the intervention.",Theme paraphrase
+ADV,Adverse effects,ADV2,Environmental / health / safety nuisances,"Waste, pests, hazards, noise",Codebook
+ADV,Adverse effects,ADV3,Governance-related effects,"Loss of autonomy, power asymmetry, instrumentalization",Codebook
+ADV,Adverse effects,ADV4,Social exclusion dynamics,"Soft exclusion, parochialism, fences perceived as excluding",Codebook

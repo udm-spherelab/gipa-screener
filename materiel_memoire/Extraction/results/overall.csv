@@ -1,3 +1,0 @@
-sample,variable,n,r1_r2_count,r1_r2_agreement,r1_r2_pabak,r1_ai_count,r1_ai_agreement,r1_ai_pabak,r2_ai_count,r2_ai_agreement,r2_ai_pabak,mean_pabak,human_ai_mean_pabak,reported_unanimous,reported_unanimity
-validation,All variables,150,145,0.966667,0.933333,131,0.873333,0.746667,137,0.913333,0.826667,0.835556,0.786667,130,0.866667
-post_validation,All variables,150,143,0.953333,0.906667,138,0.92,0.84,144,0.96,0.92,0.888889,0.88,137,0.913333
